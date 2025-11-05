@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "product1",
+      "description": "A stylish t-shirt on a hanger.",
+      "imageUrl": "https://images.unsplash.com/photo-1651761179569-4ba2aa054997?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0c2hpcnQlMjBmYXNoaW9ufGVufDB8fHx8MTc2MjM0NTY0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tshirt fashion"
+    },
+    {
+      "id": "product2",
+      "description": "A modern, minimalist lamp.",
+      "imageUrl": "https://images.unsplash.com/photo-1717744534180-01cb3a4d2ee6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsYW1wJTIwaG9tZXxlbnwwfHx8fDE3NjIzNDU2NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lamp home"
+    },
+    {
+      "id": "product3",
+      "description": "A set of wooden baby blocks.",
+      "imageUrl": "https://images.unsplash.com/photo-1484820540004-14229fe36ca4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiYWJ5JTIwdG95fGVufDB8fHx8MTc2MjM0NTY0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baby toy"
+    },
+    {
+      "id": "product4",
+      "description": "A pair of comfortable summer sandals.",
+      "imageUrl": "https://images.unsplash.com/photo-1744789759290-1ca5fc539bc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzYW5kYWxzJTIwc3VtbWVyfGVufDB8fHx8MTc2MjM0NTY0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sandals summer"
+    },
+    {
+      "id": "product5",
+      "description": "A sleek, professional laptop on a desk.",
+      "imageUrl": "https://images.unsplash.com/photo-1737868131532-0efce8062b43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsYXB0b3AlMjB0ZWNofGVufDB8fHx8MTc2MjM0NTY0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop tech"
+    },
+    {
+      "id": "product6",
+      "description": "A colorful set of kitchen utensils.",
+      "imageUrl": "https://images.unsplash.com/photo-1688398879485-b49c6a267563?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxraXRjaGVuJTIwZ2lmdHxlbnwwfHx8fDE3NjIzNDU2NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kitchen gift"
+    }
+  ]
 }
